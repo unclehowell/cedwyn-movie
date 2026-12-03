@@ -1,0 +1,42 @@
+{
+ "frame": 127,
+ "scene": "F112E",
+ "title": "The footage nobody saw",
+ "date": "25 July 2025",
+ "place": "The Grandson's desk; the site of Great House Farm / Tŷ Mawr, Llandough",
+ "cast": {"D_BILLY": "the Grandson (invented cast face; no likeness of a real person)"},
+ "setting": "s08",
+ "sets_used": ["s08", "s11", "s12"],
+ "spoken_language": null,
+ "make": "HyperFrames-only cut, silent scene: no dialogue, on-screen text in the version's language, generated room-tone/pad/tape-hiss bed. Zero spend.",
+ "shots": [
+  {"shot": 1, "start": 0, "seconds": 6.5, "set": "s12", "direction": "Hook over the housing estate at dusk, dimmed; slow push-in.", "on_screen_en": ["In 1988 a television crew filmed the farm. Who ever saw it?"]},
+  {"shot": 2, "start": 5.5, "seconds": 6.5, "set": null, "direction": "Date card in gold: date, part and scene number.", "on_screen_en": ["25 July 2025", "Part 9 · The search · Scene 127"]},
+  {"shot": 3, "start": 11, "seconds": 14, "set": "s12", "direction": "The site today: houses and the green where the farmhouse stood; slow push-in, drift left.", "on_screen_en": ["Llandough, 2025. Houses stand where Tŷ Mawr stood until 1988."]},
+  {"shot": 4, "start": 24, "seconds": 14, "set": "s08", "direction": "The Grandson's desk at night; push-in toward the laptop as its glow rises.", "on_screen_en": ["A month earlier, in June 2025, an email asked for the farm’s records to be disclosed."]},
+  {"shot": 5, "start": 37, "seconds": 13, "set": null, "direction": "The Grandson (invented cast face D_BILLY), lit cold by the screen, looking off toward it; never at camera.", "on_screen_en": ["25 July 2025: an ITV Wales report on Great House Farm, filmed in 1988, is published online as a viewing copy."]},
+  {"shot": 6, "start": 49, "seconds": 35, "set": "s11", "direction": "A plain video player (no platform branding) plays a reconstruction of the farmhouse in 1988 with a tape look: scanlines, colour fringe, tracking band, timecode, date stamp 30.11.1988. Corner label: reconstruction, not the broadcast footage. Captions name what the catalogue record describes.", "on_screen_en": ["On screen: reporter Miles Fletcher, speaking to camera.", "Bailiffs carry out the furniture. Removal vans wait in the yard.", "The occupier’s wife leaves the farm.", "And the house: still standing."]},
+  {"shot": 7, "start": 83, "seconds": 15, "set": "s11", "direction": "Records card over the blurred house: GHF-E113 and NLW 507738, each with what it does and does not show.", "on_screen_en": ["GHF-E113: Viewing copy, published online on 25 July 2025. Who uploaded it: not established.", "NLW 507738: “Eviction News Material, 30 November 1988”: one minute, HTV Wales. Cataloguer’s note: “Not viewed”."]},
+  {"shot": 8, "start": 97, "seconds": 13, "set": null, "direction": "The Grandson again, closer. The open questions.", "on_screen_en": ["Did it air in 1988? ITV Wales has neither confirmed nor denied.", "Still open: the programme, its date and time, and the complete master tape."]},
+  {"shot": 9, "start": 109, "seconds": 11, "set": "s11", "direction": "The tape look dissolves away and the house stands clean in full frame; fade to black.", "on_screen_en": ["On tape, the house is still standing."]},
+  {"shot": 10, "start": 119.5, "seconds": 6.5, "set": null, "direction": "End card.", "on_screen_en": ["Cedwyn · Diwedd · The end · Fin · A tab.bot production"]}
+ ],
+ "evidence": ["GHF-E113"],
+ "related_records": ["National Library of Wales, Watch and Listen 507738, \"Eviction News Material, 30 November 1988\""],
+ "record_limits": [
+  "GHF-E113: viewing copy published online 25 July 2025; uploader not established; not established to be the same item as NLW 507738.",
+  "NLW Watch and Listen 507738: one-minute HTV Wales videocassette; cataloguer's note \"Not viewed\".",
+  "Broadcast in 1988 neither confirmed nor denied by ITV Wales.",
+  "The 1988 footage itself is not reproduced; the house on screen is the film's own plate s11, labelled as a reconstruction."
+ ],
+ "sources_web": ["https://research.bucklerfamily.estate/evidence-library/ghf-e113-itv-wales-report-great-house-farm-1988/", "https://gwylio-gwrando.llyfrgell.cymru/detail/507738"],
+ "source": "src/F112E/hyperframes-project.zip: the HyperFrames composition (index.html holds the on-screen text in cy, en and es). Render: npx hyperframes render --variables '{\"lang\":\"cy\"}' (and en, es).",
+ "subtitles": {"cy": "subs/F112E.v1.0.0.cy.vtt", "en": "subs/F112E.v1.0.0.en.vtt", "es": "subs/F112E.v1.0.0.es.vtt"},
+ "script_version": "v1.0.0",
+ "status": "v1.0.0 3 Dec 2026: HyperFrames-only cut made (cedwyn-documentary#17); a performed cut may follow when the render budget allows",
+ "translation": {"cy": "machine-written (claude-opus-5-5), for native review", "es": "machine-written, Rioplatense, for review"},
+ "target_seconds": 120,
+ "seconds": 126,
+ "left_out": [],
+ "subtitles_rule": "cues <= 2x42 chars, <= 20 cps, 0.83-7 s"
+}
